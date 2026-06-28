@@ -1,0 +1,6 @@
+.venv/
+.vs/
+.sixth/
+__pycache__/
+*.pyc
+.streamlit/
